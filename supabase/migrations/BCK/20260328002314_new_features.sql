@@ -1,0 +1,1 @@
+ALTER TABLE queue_requests ADD COLUMN additional_rate NUMERIC(10,2) DEFAULT 0;
